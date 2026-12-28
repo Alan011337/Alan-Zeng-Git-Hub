@@ -47,9 +47,9 @@ If the hiring question is primarily about **product ownership, user discovery, p
 ### Haven — AI-native Relationship Product
 I currently work across user-needs exploration, product positioning, MVP / MLP scoping, prioritization, User Flow, information architecture, requirement decomposition, AI Coding Agent direction, functional validation, regression testing, privacy / safety, and release-readiness.
 
-- Current canonical stage: **MVP · Validating**
+- **Haven is in development.** I define how partners give and withdraw consent for shared AI features.
 - Product portfolio: [Haven — AI-native Product Portfolio](https://somber-tamarillo-df3.notion.site/Haven-AI-native-Product-Portfolio-3d8ad9856018811b96ffe8e33a7d48ef)
-- Release / broader real-user exposure remains gated pending Founder QA closure.
+- I designed acceptance tests for mutual consent, withdrawal and continued subscriber access when new purchases are paused.
 - Evidence boundary: no PMF, efficacy, validated relationship outcome, or large-scale adoption claim.
 
 ## Selected implementation evidence

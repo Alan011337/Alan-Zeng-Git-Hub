@@ -8,7 +8,7 @@ I am an NCKU Economics graduate building **Haven**, an AI-native relationship pr
 
 - **Product / AI PM evidence:** [Haven Product Portfolio](https://somber-tamarillo-df3.notion.site/Haven-AI-native-Product-Portfolio-3d8ad9856018811b96ffe8e33a7d48ef)
 - **Technical fluency:** [Curated Technical Project Map](./PROJECTS.md)
-- **Writing / knowledge work:** [Insightful Reading](https://insightfulreading.com/)
+- **Writing / knowledge work:** [Insightful Reading](https://tzuyangtseng.vercel.app/reading/en/) · [Two seats, one waitlist](./labs/two-seats/) ([繁體中文](./labs/two-seats/README.zh-Hant.md))
 - **Professional profile:** [LinkedIn](https://www.linkedin.com/in/tzu-yang-tseng-947052212/)
 
 > If you are evaluating me for an AI Product / TPM role, start with **Haven**, then use the GitHub projects to inspect technical fluency. GitHub is supporting evidence, not the primary product-ownership proof.
@@ -125,6 +125,6 @@ What this portfolio does **not** prove yet is mature software-team delivery insi
 
 - **LinkedIn:** https://www.linkedin.com/in/tzu-yang-tseng-947052212/
 - **Email:** alanzeng705@gmail.com
-- **Writing:** https://insightfulreading.com/
+- **Writing:** https://tzuyangtseng.vercel.app/reading/zh/
 
 > Recruiter shortcut: start with the [Haven Product Portfolio](https://somber-tamarillo-df3.notion.site/Haven-AI-native-Product-Portfolio-3d8ad9856018811b96ffe8e33a7d48ef) for product ownership, then use the [Technical Project Map](./PROJECTS.md) for implementation fluency.

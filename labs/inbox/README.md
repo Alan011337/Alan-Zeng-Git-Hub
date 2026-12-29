@@ -43,4 +43,6 @@ Four. At four false alerts, 90/94 ≈ 95.7%. At five, 90/95 ≈ 94.7%. Now decid
 
 The script accepts 1–100 invitations, 0–actual catches, and 0–100 false alerts. It uses exact fractions and rounds only for display. All counts are invented. No model runs or mailbox access are required.
 
+**Next exercise** · [Both models clear 98%. Would you ship either?](release.md)
+
 *Insightful Reading · Created with AI assistance.*

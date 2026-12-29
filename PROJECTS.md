@@ -12,6 +12,26 @@ If you only have a few minutes, use this order:
 
 **Intended conclusion:** I have inspectable technical fluency that supports product work close to AI and software execution. **Do not infer:** senior engineering depth, production-scale infrastructure ownership, or that I hand-coded Haven end-to-end.
 
+## Product decisions you can test · 動手驗收產品
+
+These two Python exercises use fictional data and were created with AI assistance. Both include runnable tests.
+
+### [Eleven alerts, one invitation](./labs/inbox/) · [十一則提醒，只有一封邀請](./labs/inbox/README.zh-Hant.md)
+
+A filter gets 990 of 1,000 decisions right. Ten of its eleven alerts are still false alarms. Inspect the counts, then try a second case where a team can only read the first 100 alerts. Change which email ranks 101st and see whether the product passes.
+
+AI 的準確率有 99%，但你打開的 11 封信裡，只有一封是邀請。進階題換一批信，試試看當人只能讀前 100 封，第 101 封的內容如何改變上線決定。
+
+[Try the ranking exercise](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/en/) · [翻開最後四封信](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/) · [Python checks](./labs/inbox/release_check.py)
+
+### [Two seats, one waitlist](./labs/two-seats/) · [兩個名額，一份候補名單](./labs/two-seats/README.zh-Hant.md)
+
+An event can be full and still seat the wrong people. Follow a retry and a cancellation, then compare both lists after every step across 46,656 simulated six-action sequences with fresh request IDs.
+
+座位滿了，名單就一定對嗎？先追蹤一次重送與一次取消，再看測試如何逐步比對入座與候補順序。每一步都使用新編號的六步序列共有 46,656 種，重送舊編號另行測試。
+
+[Watch the example](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/watch/en/) · [看候補短片](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/watch/)
+
 ## First-screen GitHub pin strategy
 
 The GitHub profile does not need every available pin slot filled. Prefer **five high-signal, independently owned repositories** as the default first-screen set:

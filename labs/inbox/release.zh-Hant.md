@@ -24,6 +24,8 @@
 
 </details>
 
+[把第 101 封信換成面試邀請](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/?tail=1000#cut)，再試著把第 102 封也換掉。模型的分數沒變，產品還符合條件嗎？也可以[看 30 秒短片](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/#film)。
+
 ## 動手改一次
 
 打開 B 版，保留找到的 96 封邀請。把誤報調到剛好看得完。再少找到一封，誤報上限會怎麼變？

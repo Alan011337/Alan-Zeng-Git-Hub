@@ -22,6 +22,8 @@ What if you simply hide the last four alerts? If all four are false alarms, B st
 
 </details>
 
+[Put a real invitation at rank 101](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/en/?tail=1000#cut), then switch the label at rank 102 as well. The model’s accuracy is unchanged. Does the product still pass? [Watch the 30-second film](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/en/#film).
+
 ## Can you get B through both checks?
 
 Keep all 96 catches. Move the false-alert slider until the queue just fits. Then lower catches by one and find the new limit.

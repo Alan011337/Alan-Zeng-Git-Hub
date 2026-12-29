@@ -11,6 +11,7 @@ I am an NCKU Economics graduate building **Haven**, an AI-native relationship pr
 - **Writing / knowledge work:** [Insightful Reading](https://tzuyangtseng.vercel.app/reading/en/) · [Two seats, one waitlist](./labs/two-seats/) ([繁體中文](./labs/two-seats/README.zh-Hant.md))
 - **AI evaluation lab:** [Eleven alerts, one invitation](./labs/inbox/) ([繁體中文](./labs/inbox/README.zh-Hant.md)) · [Interactive inbox](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/inbox/en/)
 - **Product decision exercise:** [Would you ship either model?](./labs/inbox/release.md) · [兩個模型，該上線哪一個？](./labs/inbox/release.zh-Hant.md)
+- **The last four emails:** [Interactive ranking exercise & film](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/en/) · [最後四封信 · 互動版與短片](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/review/)
 - **Professional profile:** [LinkedIn](https://www.linkedin.com/in/tzu-yang-tseng-947052212/)
 
 > If you are evaluating me for an AI Product / TPM role, start with **Haven**, then use the GitHub projects to inspect technical fluency. GitHub is supporting evidence, not the primary product-ownership proof.

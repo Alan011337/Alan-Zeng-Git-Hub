@@ -14,7 +14,15 @@ If you only have a few minutes, use this order:
 
 ## Product decisions you can test · 動手驗收產品
 
-These three Python exercises use fictional data and were created with AI assistance. Each includes runnable tests.
+These four Python exercises use fictional data and were created with AI assistance. Each includes runnable tests.
+
+### [One click. Why two books?](./labs/parcels/) · [只按一次，為什麼來了兩本書？](./labs/parcels/README.zh-Hant.md)
+
+An AI agent sees a timeout. Did the order vanish or just the reply? Compare three choices under both failures and write an acceptance test for the number of books that ship.
+
+讓 AI 助理在兩種情況下分別查詢、沿用原編號重送或換新編號。用八項測試檢查重複下單、同號異內容與真正的第二次購買。
+
+[Try the bookshop](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/parcels/en/) · [打開訂單簿](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/parcels/) · [Python tests](./labs/parcels/test_orders.py)
 
 ### [Eight replies. Who tried it?](./labs/replies/) · [八則留言，幾個人試過？](./labs/replies/README.zh-Hant.md)
 

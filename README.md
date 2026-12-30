@@ -6,6 +6,7 @@ I am an NCKU Economics graduate building **Haven**, an AI-native relationship pr
 
 ## Start here
 
+- **Client delivery:** [Booking and maintenance system](https://tzuyangtseng.vercel.app/en/#work) · [預約與維保系統](https://tzuyangtseng.vercel.app/zh/#work). I helped define the first release, coordinated testing and supported the launch of a paid client project.
 - **Product / AI PM evidence:** [Haven Product Portfolio](https://somber-tamarillo-df3.notion.site/Haven-AI-native-Product-Portfolio-3d8ad9856018811b96ffe8e33a7d48ef)
 - **Technical fluency:** [Curated Technical Project Map](./PROJECTS.md)
 - **Interactive films · 3 min 11 sec** — [Six decisions in AI and product design](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/films/en/) · [六部短片，六個選擇](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/films/). Pause before the answer, then try the exercise.
@@ -120,6 +121,7 @@ What this portfolio does **not** prove yet is mature software-team delivery insi
 
 ## Learning
 
+- Non-credit coursework on Coursera — IBM, *Machine Learning with Python* (Dec 2026) · University of Colorado Boulder, *Network Systems: Principles in Practice Specialization* (Nov 2026).
 - Harvard CS50x, CS50P
 - freeCodeCamp Python Developer & Relational Database Developer Certifications
 - IBM RAG and Agentic AI series: RAG, vector databases, AI Agents, MCP, LangChain, LangGraph, CrewAI, AutoGen, BeeAI, multimodal generative AI

@@ -14,7 +14,15 @@ If you only have a few minutes, use this order:
 
 ## Product decisions you can test · 動手驗收產品
 
-These two Python exercises use fictional data and were created with AI assistance. Both include runnable tests.
+These three Python exercises use fictional data and were created with AI assistance. Each includes runnable tests.
+
+### [Eight replies. Who tried it?](./labs/replies/) · [八則留言，幾個人試過？](./labs/replies/README.zh-Hant.md)
+
+One tutorial has eight replies, the other has three. Separate the author's replies, count distinct readers and check who reports trying the lesson. Change just one speaker and see which count moves.
+
+同一份摺紙教學，兩版各有兩則實作回報。換掉其中一則回報的署名，能讓結果翻盤嗎？用 Python 集合分開計算回覆和回報的讀者。
+
+[Count the replies](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/replies/en/) · [動手核對](https://insightful-reading-jam.alan-tseng-0113.chatgpt.site/replies/) · [Python exercise](./labs/replies/replies.py)
 
 ### [Eleven alerts, one invitation](./labs/inbox/) · [十一則提醒，只有一封邀請](./labs/inbox/README.zh-Hant.md)
 
